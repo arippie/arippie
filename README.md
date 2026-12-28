@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm AJ! 👋
 
-<!--
-**arippie/arippie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the **University of Vermont**, minoring in Mathematics and Statistics. I'm interested in software engineering, artificial intelligence and machine learning, cybersecurity, and data analytics.
 
-Here are some ideas to get you started:
+I enjoy building projects, solving technical problems, and applying what I learn through hands-on development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+**Languages:**
+- C++
+- Java
+- Python
+- SQL
+
+**Technologies & Tools:**
+- Git & GitHub
+- CMake
+- Flask
+- HTML & CSS
+- CLion
+- Visual Studio Code
+
+**Areas of Interest:**
+- Data Structures & Algorithms
+- Artificial Intelligence & Machine Learning
+- Cybersecurity
+- Data Analysis
+
+## 💻 Featured Projects
+
+### [Movie Data Structures](https://github.com/arippie/Movie-Data-structures)
+C++ project implementing and comparing Binary Search Trees, AVL Trees, and Splay Trees. Explores how insertion order and tree balancing affect search performance using a dataset of 1,000 movies.
+
+### Cybersecurity Final Project
+Python-based cybersecurity project combining concepts and techniques from multiple cybersecurity labs. *(Repository coming soon.)*
+
+## 🎓 Education
+
+**University of Vermont**
+
+Bachelor's Degree in Computer Science  
+Minors in Mathematics and Statistics  
+Expected Graduation: Spring 2028
+
+## 📫 Connect With Me
+
+- [GitHub](https://github.com/arippie)
+- [LinkedIn](https://www.linkedin.com/in/alden-rippie-b825a443b/)
