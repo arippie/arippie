@@ -16,6 +16,7 @@ I enjoy building projects, solving technical problems, and applying what I learn
 - Git & GitHub
 - CMake
 - Flask
+- SQLite
 - HTML & CSS
 - CLion
 - Visual Studio Code
@@ -29,10 +30,12 @@ I enjoy building projects, solving technical problems, and applying what I learn
 ## 💻 Featured Projects
 
 ### [Movie Data Structures](https://github.com/arippie/Movie-Data-structures)
-C++ project implementing and comparing Binary Search Trees, AVL Trees, and Splay Trees. Explores how insertion order and tree balancing affect search performance using a dataset of 1,000 movies.
 
-### Cybersecurity Final Project
-Python-based cybersecurity project combining concepts and techniques from multiple cybersecurity labs. *(Repository coming soon.)*
+C++ project implementing and comparing Binary Search Trees, AVL Trees, and Splay Trees. Analyzes how insertion order and tree balancing affect search performance using a dataset of 1,000 movies.
+
+### [Cybersecurity Intranet Application](https://github.com/arippie/Cybersecurity-Intranet)
+
+Python and Flask-based company intranet application demonstrating cybersecurity concepts, including user authentication, salted PBKDF2 password hashing, account lockout, role-based access control, and SQL injection protection.
 
 ## 🎓 Education
 
